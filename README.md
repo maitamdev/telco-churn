@@ -2,7 +2,7 @@
 
 Đề tài 1 · Lập trình cho Trí tuệ nhân tạo và Khoa học dữ liệu (04224). **Telco Care** là ứng dụng Streamlit để nhập thuê bao, tính xác suất rời dịch vụ và xuất danh sách ưu tiên chăm sóc. Mô hình Random Forest đã huấn luyện trên bộ mẫu IBM được đóng gói sẵn. Sau khi cài môi trường, ứng dụng có thể chấm điểm dữ liệu mới ngay trên máy cá nhân, kể cả khi ngoại tuyến.
 
-**[Báo cáo PDF](docs/Bao_cao_Telco_Churn.pdf) · [Slide PowerPoint](docs/Thuyet_trinh_Telco_Churn.pptx) · [Quy trình 10 bước, rubric và vấn đáp](docs/Quy_trinh_va_bao_ve.md)**
+
 
 ![Màn hình dự báo một thuê bao trên Telco Care](docs/Giao_dien_Telco_Care.png)
 
