@@ -98,5 +98,4 @@ Demo nhận trực tiếp đầu vào mới. Việc áp dụng cho một nhà m�
 
 ## Trước khi nộp
 
-Theo mục 6 của hướng dẫn cuối kỳ, nhóm ghi rõ cách dùng AI. Bản tham khảo này có mã, phân tích, demo và tài liệu do OpenAI Codex hỗ trợ xây dựng. Nhóm tự thực hiện và ghi nhận phần mã/phân tích của mình, điền tên, lớp, MSSV và vai trò thật, xác nhận đăng ký với giảng viên và luyện giải thích, chỉnh sửa khi vấn đáp. Phần đối chiếu căn cứ bảng 4–4–2 trong PDF được cung cấp. BM06 chi tiết do giảng viên quản lý.
 
