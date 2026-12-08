@@ -1,0 +1,290 @@
+{
+  "data": {
+    "rows": 7043,
+    "columns": 21,
+    "duplicates": 0,
+    "duplicate_ids": 0,
+    "positive": 1869,
+    "blank_total": 11,
+    "blank_at_zero": 11
+  },
+  "seed": 42,
+  "source_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+  "versions": {
+    "scikit-learn": "1.7.2",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "joblib": "1.5.2",
+    "streamlit": "1.50.0"
+  },
+  "python": "3.12.14",
+  "cv": {
+    "Baseline": {
+      "ap": 0.26532544378698225,
+      "sd": 0.00047337278106509564,
+      "params": {}
+    },
+    "Logistic Regression": {
+      "ap": 0.6674201431531929,
+      "sd": 0.023458504589899627,
+      "params": {
+        "model__C": 10
+      }
+    },
+    "Random Forest": {
+      "ap": 0.6709234846959704,
+      "sd": 0.010904679029694697,
+      "params": {
+        "model__max_depth": null,
+        "model__min_samples_leaf": 8
+      }
+    }
+  },
+  "test": {
+    "Baseline": {
+      "threshold": 0.5,
+      "accuracy": 0.7345635202271115,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f2": 0.0,
+      "ap": 0.2654364797728886,
+      "roc_auc": 0.5,
+      "tn": 1035,
+      "fp": 0,
+      "fn": 374,
+      "tp": 0,
+      "alerts": 0
+    },
+    "Logistic Regression": {
+      "threshold": 0.18,
+      "accuracy": 0.694819020581973,
+      "precision": 0.46121883656509693,
+      "recall": 0.8903743315508021,
+      "f1": 0.6076642335766423,
+      "f2": 0.7506762849413886,
+      "ap": 0.6291366082401476,
+      "roc_auc": 0.8413547237076648,
+      "tn": 646,
+      "fp": 389,
+      "fn": 41,
+      "tp": 333,
+      "alerts": 722
+    },
+    "Random Forest": {
+      "threshold": 0.18,
+      "accuracy": 0.6884315117104329,
+      "precision": 0.45517241379310347,
+      "recall": 0.8823529411764706,
+      "f1": 0.6005459508644222,
+      "f2": 0.7429085997298515,
+      "ap": 0.6438370443262831,
+      "roc_auc": 0.8395321501459609,
+      "tn": 640,
+      "fp": 395,
+      "fn": 44,
+      "tp": 330,
+      "alerts": 725
+    }
+  },
+  "split": {
+    "train": {
+      "n": 4225,
+      "yes": 1121
+    },
+    "validation": {
+      "n": 1409,
+      "yes": 374
+    },
+    "test": {
+      "n": 1409,
+      "yes": 374
+    }
+  },
+  "winner": "Random Forest",
+  "threshold": 0.18,
+  "min_precision": 0.45,
+  "validation": {
+    "Baseline": {
+      "threshold": 0.5,
+      "accuracy": 0.7345635202271115,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f2": 0.0,
+      "ap": 0.2654364797728886,
+      "roc_auc": 0.5,
+      "tn": 1035,
+      "fp": 0,
+      "fn": 374,
+      "tp": 0,
+      "alerts": 0
+    },
+    "Logistic Regression": {
+      "threshold": 0.18,
+      "accuracy": 0.6841731724627396,
+      "precision": 0.4508990318118949,
+      "recall": 0.8716577540106952,
+      "f1": 0.5943482224247949,
+      "f2": 0.7345651194231636,
+      "ap": 0.6419447107965338,
+      "roc_auc": 0.8365845152290166,
+      "tn": 638,
+      "fp": 397,
+      "fn": 48,
+      "tp": 326,
+      "alerts": 723
+    },
+    "Random Forest": {
+      "threshold": 0.18,
+      "accuracy": 0.6863023420865862,
+      "precision": 0.4532967032967033,
+      "recall": 0.8823529411764706,
+      "f1": 0.5989110707803993,
+      "f2": 0.7419064748201439,
+      "ap": 0.6408713418501959,
+      "roc_auc": 0.8373698623059238,
+      "tn": 637,
+      "fp": 398,
+      "fn": 44,
+      "tp": 330,
+      "alerts": 728
+    }
+  },
+  "default_test": {
+    "threshold": 0.5,
+    "accuracy": 0.7955997161107168,
+    "precision": 0.6628787878787878,
+    "recall": 0.4679144385026738,
+    "f1": 0.54858934169279,
+    "f2": 0.4971590909090909,
+    "ap": 0.6438370443262831,
+    "roc_auc": 0.8395321501459609,
+    "tn": 946,
+    "fp": 89,
+    "fn": 199,
+    "tp": 175,
+    "alerts": 264
+  },
+  "eda": [
+    {
+      "figure": "figures/01-label.png",
+      "title": "Phân bố nhãn",
+      "note": "1121 trong 4225 khách rời dịch vụ (26.5%). Baseline đoán ở lại sẽ bỏ sót toàn bộ nhóm này.",
+      "groups": {
+        "Rời": {
+          "n": 1121,
+          "yes": 1121
+        },
+        "Ở lại": {
+          "n": 3104,
+          "yes": 0
+        }
+      }
+    },
+    {
+      "figure": "figures/02-contract.png",
+      "title": "Thời hạn hợp đồng",
+      "note": "Nhóm “Từng tháng” có 1002/2326 khách rời (43.1%), so với 2.5% ở nhóm “Hai năm”.",
+      "groups": {
+        "Hai năm": {
+          "n": 1034,
+          "yes": 26
+        },
+        "Một năm": {
+          "n": 865,
+          "yes": 93
+        },
+        "Từng tháng": {
+          "n": 2326,
+          "yes": 1002
+        }
+      }
+    },
+    {
+      "figure": "figures/03-tenure.png",
+      "title": "Thời gian sử dụng",
+      "note": "Nhóm “0–12” có 623/1318 khách rời (47.3%), so với 9.6% ở nhóm “49 trở lên”.",
+      "groups": {
+        "0–12": {
+          "n": 1318,
+          "yes": 623
+        },
+        "13–24": {
+          "n": 629,
+          "yes": 184
+        },
+        "25–48": {
+          "n": 940,
+          "yes": 186
+        },
+        "49 trở lên": {
+          "n": 1338,
+          "yes": 128
+        }
+      }
+    },
+    {
+      "figure": "figures/04-monthly.png",
+      "title": "Cước hằng tháng",
+      "note": "Nhóm “70–<100” có 617/1618 khách rời (38.1%), so với 12.0% ở nhóm “Dưới 40”.",
+      "groups": {
+        "Dưới 40": {
+          "n": 1097,
+          "yes": 132
+        },
+        "40–<70": {
+          "n": 966,
+          "yes": 219
+        },
+        "70–<100": {
+          "n": 1618,
+          "yes": 617
+        },
+        "Từ 100": {
+          "n": 544,
+          "yes": 153
+        }
+      }
+    },
+    {
+      "figure": "figures/05-internet.png",
+      "title": "Kết nối Internet",
+      "note": "Nhóm “Cáp quang” có 780/1843 khách rời (42.3%), so với 7.3% ở nhóm “Không dùng”.",
+      "groups": {
+        "Cáp quang": {
+          "n": 1843,
+          "yes": 780
+        },
+        "DSL": {
+          "n": 1474,
+          "yes": 275
+        },
+        "Không dùng": {
+          "n": 908,
+          "yes": 66
+        }
+      }
+    },
+    {
+      "figure": "figures/06-support.png",
+      "title": "Hỗ trợ kỹ thuật",
+      "note": "Nhóm “Thiếu hỗ trợ” có 870/2082 khách rời (41.8%), so với 7.3% ở nhóm “Không Internet”.",
+      "groups": {
+        "Có hỗ trợ": {
+          "n": 1235,
+          "yes": 185
+        },
+        "Không Internet": {
+          "n": 908,
+          "yes": 66
+        },
+        "Thiếu hỗ trợ": {
+          "n": 2082,
+          "yes": 870
+        }
+      }
+    }
+  ]
+}
